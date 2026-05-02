@@ -1,1 +1,2 @@
 # AzureAIFoundry
+Learning repo
